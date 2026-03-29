@@ -1,0 +1,115 @@
+/* Container utama */
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Judul utama */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Section title */
+.section-title {
+  margin: 30px 0 15px;
+}
+
+/* Wrapper search + filter */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input search */
+.search-input {
+  padding: 12px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Dropdown filter */
+.filter-select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Grid layout */
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card berita */
+.news-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 15px;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Gambar berita */
+.news-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Judul link */
+.news-title {
+  text-decoration: none;
+  color: black;
+}
+
+.news-title h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Headline */
+.news-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Badge premium */
+.premium {
+  display: inline-block;
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

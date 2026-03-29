@@ -1,0 +1,114 @@
+/* Background halaman */
+body {
+  background-color: #f5f7fb;
+}
+
+/* Container */
+.detail-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* 🔙 Back button (lebih modern) */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: #f0f0f0;
+}
+
+/* 🧾 Card utama */
+.detail-card {
+  display: flex;
+  gap: 25px;
+  border-radius: 18px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  align-items: flex-start;
+}
+
+/* 🖼️ Wrapper gambar */
+.image-wrapper {
+  width: 380px;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+/* Gambar */
+.detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+/* efek hover gambar */
+.image-wrapper:hover .detail-img {
+  transform: scale(1.05);
+}
+
+/* 📄 Konten kanan */
+.detail-content {
+  flex: 1;
+}
+
+/* Judul */
+.detail-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Deskripsi */
+.detail-headline {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Info bawah */
+.detail-info {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* Badge premium */
+.premium {
+  display: inline-block;
+  background: #ffe5e5;
+  color: red;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .detail-card {
+    flex-direction: column;
+  }
+
+  .image-wrapper {
+    width: 100%;
+    height: 200px;
+  }
+}
